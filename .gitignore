@@ -1,0 +1,10 @@
+.env
+/Makefile
+/Makefile.old
+/MYMETA.*
+/pm_to_blib
+/blib/
+/WebService-IGamingTools-*
+*.tar.gz
+*.bak
+*.swp
